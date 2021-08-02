@@ -1,4 +1,4 @@
-1. [微软术语搜索](https://www.microsoft.com/Language/zh-cn/Search.aspx)
+1. [微软术语搜索](https://www.microsoft.com/zh-cn/language)
 2. [《游戏引擎架构》中英词汇索引表](http://www.cnblogs.com/miloyip/p/GameEngineArchitectureIndex.html) 
 
 英文词 | 对应翻译
